@@ -1,0 +1,33 @@
+# FastAPI + LangChain 框架依赖
+# Web框架
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-socketio>=5.11.0
+python-multipart>=0.0.12
+
+# LangChain生态
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+
+# AI/ML
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+torch>=2.4.0
+torchvision>=0.19.0
+
+# HTTP客户端
+httpx>=0.27.0
+aiohttp>=3.10.0
+requests>=2.32.0
+
+# 工具库
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+python-dotenv>=1.0.0
+aiofiles>=24.1.0
+
+# 并发处理
+asyncio-throttle>=1.0.2
+anyio>=4.6.0
